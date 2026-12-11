@@ -3,7 +3,7 @@ body { margin: 0 auto; max-width: 48rem; padding: 1.5rem clamp(1rem, 5vw, 3rem) 
 header { border-bottom: 1px solid #aaa899; padding-bottom: 1rem; }
 .brand, nav { font-family: system-ui, sans-serif; }
 .brand { font-weight: 700; margin: 0; }
-nav { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0 2rem; }
 nav a { display: inline-flex; align-items: center; min-height: 44px; }
 a { color: #245548; text-underline-offset: .15em; overflow-wrap: anywhere; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
